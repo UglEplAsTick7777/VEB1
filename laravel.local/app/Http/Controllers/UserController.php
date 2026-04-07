@@ -8,26 +8,22 @@ class UserController extends Controller
 {
     public function show()
     {
-        return "bebra";
+    return view('post.show', [
+        'title' => 'Ogurec',
+        'name' => 'Durak',
+        'surname' => 'Lollol'
+]);
     }
-    public function all()
+        public function m1()
     {
-        return "igra v kalmara";
+    return view('post.m1');
     }
-        public function name($name)
+            public function m2()
     {
-        return "name neki " . $name;
+    return view('post.m2');
     }
-            public function city($name)
+    public function m3()
     {
-        $posts = [
-    'user1' => 'новосиб',
-    'user2' => 'вихоревка',
-    'user4' => 'великие луки',
-                ];
-                return $posts[$name];
-
+    return view('post.m3');
     }
-    
-
 }

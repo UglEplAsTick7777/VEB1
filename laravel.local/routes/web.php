@@ -1,10 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\PostController;
-use App\Http\Controllers\UserController;
+use App\Http\Controllers\ZController;
+// use App\Http\Controllers\TestController;
 
-Route::get('/', [UserController::class, 'show']);
-Route::get('/m1', [UserController::class, 'm1']);
-Route::get('/m2', [UserController::class, 'm2']);
-Route::get('/m3', [UserController::class, 'm3']);
+
+// Route::get('/',[TestController::class, 'show']);
+Route::get('/show',[ZController::class, 'show']);
+Route::get('/show2',[ZController::class, 'show2']);
+Route::get('/show3',[ZController::class, 'show3']);
+Route::get('/show4',[ZController::class, 'show4']);

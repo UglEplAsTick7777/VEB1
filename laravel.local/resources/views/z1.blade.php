@@ -6,6 +6,12 @@
     <title>Document</title>
 </head>
 <body>
-    m2
+    @foreach($links as $link)
+    <ul>
+        <li>
+    <a href="http://{{$link['href']}}">{{ $link['text']}}</a>
+        <li>
+    <ul>
+        @endforeach
 </body>
 </html>
